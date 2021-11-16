@@ -1,11 +1,16 @@
+## 스택
+- 공통: typescript, graphql
+- 프론트엔드: react, redux, tailwind, graphql-codegen, apollo/client
+- 백엔드: express, pg, typeorm ,apollo-server-express
+
 ## 21일까지
-- 프론트엔드: 셋업
+- 프론트엔드: 셋업 & 스택 공부
 - 백엔드: 스택 공부
 
 ## 22일 ~ 28일까지
+- 공통: 배포
 - 프론트엔드: 홈 / 회원
 - 백엔드: 셋업, 스키마, DB, 홈 api(가입, 로그인, auth)
-- 공통: 배포
 
 ## 29일 ~ 5일까지
 - 프론트엔드: 트레이너
