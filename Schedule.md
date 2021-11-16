@@ -1,8 +1,3 @@
-## 스택
-- 공통: typescript, graphql
-- 프론트엔드: react, redux, tailwind, graphql-codegen, apollo/client
-- 백엔드: express, pg, typeorm, apollo-server-express
-
 ## 21일까지
 - 프론트엔드: 셋업 & 스택 공부
 - 백엔드: 스택 공부
