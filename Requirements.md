@@ -2,7 +2,7 @@
 
 ## Bare minimum requirements
 ### 홈
-- 가입, OAuth, 로그인, 로그아웃
+- 가입, 탈퇴, OAuth, 로그인, 로그아웃
 
 ### 공통
 - 하단 네비게이션 바
