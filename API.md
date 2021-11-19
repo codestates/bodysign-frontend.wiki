@@ -1,4 +1,3 @@
-# API
 ## Home
 - query: Log in (일반, OAuth)
 - mutation: Sign up (일반, OAuth)
