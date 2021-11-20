@@ -7,24 +7,26 @@
 
 
 ## 회원
-### 홈
-- query
+### 1. 홈
+`query`
   - member info - inbody(m_id)
 
-### 수업
-- query
+### 2. 수업
+`query`
   - session(m_id) - exercise(session_id) - volume(exercise_id)
 
-### 채팅
-- query
+### 3. 채팅
+`query`
   - 공지, 메시지, 사진
-- mutation
+
+`mutation`
   - 실시간 대화(socket io), 사진 삭제 
 
-### 전체
-- query
+### 4. 전체
+`query`
   - member info - inbody(m_id)
-- mutation
+
+`mutation`
   - 비밀번호 변경(m_id, password, newPassword)
   - 정보 수정(m_id, email, phone)
   - 탈퇴(m_id, password)
