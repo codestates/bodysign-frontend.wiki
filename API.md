@@ -1,6 +1,7 @@
 ## Index
 `query`
 - Log in (email, password)
+
 `mutation`
 - Sign up(회원, 트레이너)
 
