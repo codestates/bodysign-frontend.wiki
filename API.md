@@ -1,7 +1,7 @@
 ## Index
-### query
+#### query
 - Log in (email, password)
-### mutation
+#### mutation
 - Sign up(회원, 트레이너)
 
 
