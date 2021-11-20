@@ -7,8 +7,8 @@
 
 ## 회원
 ### Home
-#### query
-- member info - inbody(m_id)
+- query
+ - member info - inbody(m_id)
 
 ### 수업
 #### query
