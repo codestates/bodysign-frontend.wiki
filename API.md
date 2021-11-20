@@ -6,7 +6,7 @@
 
 
 ## 회원
-### Home
+### 홈
 - query
   - member info - inbody(m_id)
 
