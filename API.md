@@ -25,3 +25,4 @@
   - 비밀번호 변경(m_id, password, newPassword)
   - 정보 수정(m_id, email, phone)
   - 탈퇴(m_id, password)
+  - 인바디 추가(inbody_date, weight, skeletal_muscle, body_fat) 
