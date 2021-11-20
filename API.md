@@ -20,7 +20,7 @@
 
 ### 전체
 - query
-  - member info
+  - member info - inbody(m_id)
 - mutation
   - 비밀번호 변경(m_id, password, newPassword)
   - 정보 수정(m_id, email, phone)
