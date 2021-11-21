@@ -18,7 +18,7 @@
   - 채팅방, 메시지, 공지, 사진
 
 - `mutation`
-  - 실시간 대화(socket io), 사진 삭제 
+  - 실시간 대화(socket io), 사진 추가 및 삭제 
 
 ### 4. 전체
 - `query`
@@ -56,11 +56,25 @@
   - 세션 추가(m_id, session_date, cost, times, permission)
   - 수업 추가(t_id, m_id, date, feedback = null): 날짜, 시간은 date하나에 넣을 건지?
   - 운동 종목 추가(t_id, category_id, name) & 볼륨 작성(exercise_id, weight, reps, sets) & 피드백 작성(feedback) & 수업 완료 여부(boolean): API를 분리할 지?
+  - 운동 종목 삭제(t_id, exercise_id)
 
 ### 3. 운동
 - `query`
+  - exerciseCategory(t_id) - exercise(category_id)
 
-### 4. 전체
+- `mutation`
+  - 카테고리 추가(t_id, name)
+  - 운동 추가(
+  - 운동 삭제(t_id, exercise_id)
+
+### 4. 채팅
+- `query`
+  - 채팅방, 메시지, 공지, 사진
+
+- `mutation`
+  - 실시간 대화(socket io), 공지 작성 및 수정, 사진 추가 및 삭제 
+
+### 5. 전체
 - `query`
   - member info - inbody(m_id)
 
