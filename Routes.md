@@ -1,5 +1,6 @@
 ## index > singup
-
+- index
+- singup
 
 ## index > trainer-session
 <session, member, exercise, menu>
