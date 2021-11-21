@@ -1,8 +1,6 @@
 ## Index
-- `query`
-  - Log in (email, password)
-
 - `mutation`
+  - Log in (email, password)
   - Sign up (회원, 트레이너)
 
 
@@ -34,25 +32,27 @@
 
 
 ## 트레이너
-### 수업
-- query
-  - 
+### 1. 수업
+- `query`
+  - session(t_id)
+  - members(t_id) - totalSession(m_id): 세션 진행 횟수 / 세션 총 횟수
 
-### 회원
-- query
-  - 
+- `mutation`
+  - 수업 추가(t_id, m_id, date, feedback: null): 날짜, 시간은 date하나에 넣을 건지?
+  - 수업 삭제(m_id, session_id): totalSession 횟수 +1 ? 세션 진행 횟수가 마이너스가 되는 시점은 운동 기록 체크 이후?
 
-### 운동
-- query
-  - 
-- mutation
-  - 
+### 2. 회원
+- `query`
 
-### 전체
-- query
-  - 
-- mutation
+
+### 3. 운동
+- `query`
+
+### 4. 전체
+- `query`
+  - member info - inbody(m_id)
+
+- `mutation`
   - 비밀번호 변경(m_id, password, newPassword)
   - 정보 수정(m_id, email, phone)
   - 탈퇴(m_id, password)
-  - 
