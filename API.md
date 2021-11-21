@@ -15,7 +15,7 @@
 
 ### 3. 채팅
 - `query`
-  - 공지, 메시지, 사진
+  - 채팅방, 메시지, 공지, 사진
 
 - `mutation`
   - 실시간 대화(socket io), 사진 삭제 
@@ -38,12 +38,16 @@
   - members(t_id) - totalSession(m_id): 세션 진행 횟수 / 세션 총 횟수
 
 - `mutation`
-  - 수업 추가(t_id, m_id, date, feedback: null): 날짜, 시간은 date하나에 넣을 건지?
+  - 수업 추가(t_id, m_id, date, feedback = null): 날짜, 시간은 date하나에 넣을 건지?
   - 수업 삭제(m_id, session_id): totalSession 횟수 +1 ? 세션 진행 횟수가 마이너스가 되는 시점은 운동 기록 체크 이후?
 
 ### 2. 회원
 - `query`
+  - members(t_id)
+  - members(phone: length 8)
 
+- `mutation`
+  - 카테고리 추가(t_id, name)
 
 ### 3. 운동
 - `query`
