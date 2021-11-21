@@ -43,11 +43,19 @@
 
 ### 2. 회원
 - `query`
-  - members(t_id)
+  - memberCategory(t_id)
+  - members(t_id) - memberCategory(m_id)
+  - session(m_id)
   - members(phone: length 8)
-
+  - exerciseCategory(t_id) - exercise(category_id)
+  
 - `mutation`
+  - 회원 추가(m_id)
   - 카테고리 추가(t_id, name)
+  - 졸업 유무 변경(boolean)
+  - 세션 추가(m_id, session_date, cost, times, permission)
+  - 수업 추가(t_id, m_id, date, feedback = null): 날짜, 시간은 date하나에 넣을 건지?
+  - 운동 종목 추가 & 볼륨 작성 & 피드백 작성 & 수업 완료 여부(boolean)
 
 ### 3. 운동
 - `query`
