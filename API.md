@@ -55,8 +55,12 @@
   - 졸업 유무 변경(boolean)
   - 세션 추가(m_id, session_date, cost, times, permission)
   - 수업 추가(t_id, m_id, date, feedback = null): 날짜, 시간은 date하나에 넣을 건지?
-  - 운동 종목 추가(t_id, category_id, name) & 볼륨 작성(exercise_id, weight, reps, sets) & 피드백 작성(feedback) & 수업 완료 여부(boolean): API를 분리할 지?
+  - 운동 종목 추가(t_id, category_id, name)
   - 운동 종목 삭제(t_id, exercise_id)
+  - 볼륨 작성(exercise_id, weight, reps, sets)
+  - 피드백 작성(feedback)
+  - 수업 완료 여부(boolean)
+
 
 ### 3. 운동
 - `query`
