@@ -76,9 +76,11 @@
 
 ### 5. 전체
 - `query`
-  - member info - inbody(m_id)
+  - trainer info(t_id)
+  - members(t_id) - totalSession(m_id)
 
 - `mutation`
   - 비밀번호 변경(m_id, password, newPassword)
   - 정보 수정(m_id, email, phone)
   - 탈퇴(m_id, password)
+  - 기간 조회(start_session_date, end_session_date)
