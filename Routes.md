@@ -23,9 +23,9 @@
 
 
 ## index > member
-<home, session, chat, menu>
-### home
-- home
+<main, session, chat, menu>
+### main
+- main
 
 ### session
 - session > detail
