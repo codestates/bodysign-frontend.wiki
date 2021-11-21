@@ -22,7 +22,7 @@
 
 
 
-## index - member
+## index > member
 <home, session, chat, menu>
 ### home
 - home
