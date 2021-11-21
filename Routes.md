@@ -1,7 +1,7 @@
 ## index
 - index > signup 
 
-## index > trainer-session
+## index > trainer
 <session, member, exercise, menu>
 ### session
 - session > add-session > select-member
