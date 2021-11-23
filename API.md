@@ -39,7 +39,8 @@
 
 - `mutation`
   - 수업 추가(t_id, m_id, date, feedback = null): 날짜, 시간은 date하나에 넣을 건지?
-  - 수업 삭제(m_id, session_id): totalSession 횟수 +1 ? 세션 진행 횟수가 마이너스가 되는 시점은 운동 기록 체크 이후?
+  - 수업 완료(m_id, session_id)
+  - 수업 삭제(m_id, session_id)
 
 ### 2. 회원
 - `query`
@@ -51,7 +52,7 @@
   
 - `mutation`
   - 회원 추가(m_id)
-  - 회원 카테고리 변경(m_id, category): 마무리 버튼이 없네?
+  - 회원 카테고리 변경(m_id, category)
   - 졸업 유무 변경(boolean)
   - 세션 추가(m_id, session_date, cost, times, permission)
   - 수업 추가(t_id, m_id, date, feedback = null): 날짜, 시간은 date하나에 넣을 건지?
