@@ -3,10 +3,10 @@
 
 ## index > trainer
 <session, member, exercise, menu>
-### session
+### session(일정, 피드백)
 - session > add-session > select-member
 
-### member
+### member(관리, 졸업)
 - manage-member > chat  
 - manage-member > [emailId]-home 
 - manage-member > [emailId]-session > detail > select-exercise 	
