@@ -5,11 +5,12 @@
 <session, member, exercise, menu>
 ### session(일정, 피드백)
 - session > add-session > select-member
+- session(피드백) > [emailId]-session-detail
 
 ### member(관리, 졸업)
 - manage-member > chat  
 - manage-member > [emailId]-home 
-- manage-member > [emailId]-session > detail > select-exercise 	
+- manage-member > [emailId]-session > [emailId]-session-detail > select-exercise 	
 - manage-member > [emailId]-inbody 
 
 ### exercise
