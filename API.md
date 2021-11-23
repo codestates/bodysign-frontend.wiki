@@ -41,6 +41,7 @@
   - 수업 추가(t_id, m_id, date, feedback = null): 날짜, 시간은 date하나에 넣을 건지?
   - 수업 완료(m_id, session_id)
   - 수업 삭제(m_id, session_id)
+  - 피드백 완료(m_id, session_id)
 
 ### 2. 회원
 - `query`
@@ -60,7 +61,6 @@
   - 운동 종목 삭제(t_id, exercise_id)
   - 볼륨 작성(exercise_id, weight, reps, sets)
   - 피드백 작성(feedback)
-  - 수업 완료 여부(boolean)
 
 
 ### 3. 운동
