@@ -35,6 +35,7 @@
 ### 1. 수업
 - `query`
   - session(t_id) - members(m_id) - totalSession(m_id): 세션 진행 횟수 / 세션 총 횟수
+  - memberCategory(t_id) - members
 
 - `mutation`
   - 수업 추가(t_id, m_id, date, feedback = null): 날짜, 시간은 date하나에 넣을 건지?
