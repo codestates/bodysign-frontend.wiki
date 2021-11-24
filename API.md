@@ -35,8 +35,8 @@
 ### 1. 수업
 - `query`
   - trainer info
-  - session: members(t_id) - session / totalSession
-  - select-member: members(t_id) - memberCategory
+  - session: session(t_id) - members
+  - select-member: memberCategory(t_id) / members(t_id) - memberCategory / totalSession
 
 - `mutation`
   - 수업 추가(t_id, m_id, date, feedback = null): 날짜, 시간은 date하나에 넣을 건지?
