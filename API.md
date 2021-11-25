@@ -52,15 +52,19 @@
   - exerciseCategory(t_id) - exercise(category_id)
   
 - `mutation`
-  - 회원 추가(m_id)
-  - 회원 카테고리 변경(m_id, category)
-  - 졸업 유무 변경(boolean)
+  - 회원 추가(t_id, m_id)
+  - 회원 삭제(t_id, m_id)
+  - 회원 카테고리 추가(t_id, memberCategory_name)
+
+  - 졸업 유무 변경(t_id, m_id, boolean)
+  - 회원 카테고리 변경(t_id, m_id, memberCategory_name)
   - 세션 추가(m_id, session_date, cost, times, permission)
-  - 수업 추가(t_id, m_id, date, feedback = null): 날짜, 시간은 date하나에 넣을 건지?
-  - 운동 종목 추가(t_id, category_id, name)
-  - 운동 종목 삭제(t_id, exercise_id)
+
+  - 수업 추가(t_id, m_id, date, feedback = null)
+  - 운동 종목 추가(t_id, exerciseCategory_id, name)
+  - 운동 종목 삭제(exercise_id)
   - 볼륨 작성(exercise_id, weight, reps, sets)
-  - 피드백 작성(feedback)
+  - 피드백 작성(session_id, feedback)
   - 피드백 완료(session_id)
 
 
@@ -69,7 +73,7 @@
   - exerciseCategory(t_id) - exercise(category_id)
 
 - `mutation`
-  - 카테고리 추가(t_id, name)
+  - 운동 카테고리 추가(t_id, exerciseCategory_name)
   - 운동 추가(t_id, name, category)
   - 운동 삭제(t_id, exercise_id)
 
