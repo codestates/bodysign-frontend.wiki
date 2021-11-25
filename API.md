@@ -1,17 +1,17 @@
 ## Index
 - `mutation`
   - Log in (email, password)
-  - Sign up (회원, 트레이너)
+  - Sign up (...arg, gender, 회원 or 트레이너)
 
 
 ## 회원
 ### 1. 홈
 - `query`
-  - member info - inbody(m_id)
+  - member info - inbody
 
 ### 2. 수업
 - `query`
-  - session(m_id) - exercise(session_id) - volume(exercise_id)
+  - session(m_id) - exercise - volume
 
 ### 3. 채팅
 - `query`
@@ -22,7 +22,7 @@
 
 ### 4. 전체
 - `query`
-  - member info - inbody(m_id)
+  - member info - inbody
 
 - `mutation`
   - 비밀번호 변경(m_id, password, newPassword)
