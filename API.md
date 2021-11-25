@@ -7,7 +7,7 @@
 ## 회원
 ### 1. 홈
 - `query`
-  - member info - inbody
+  - user info - inbody
 
 ### 2. 수업
 - `query`
@@ -22,7 +22,7 @@
 
 ### 4. 전체
 - `query`
-  - member info - inbody
+  - user info - inbody
 
 - `mutation`
   - 비밀번호 변경(m_id, password, newPassword)
@@ -35,20 +35,20 @@
 ### 1. 수업
 - `query`
   - trainer info
-  - session: session(t_id) - members
-  - select-member: members(t_id) - memberCategory / totalSession
+  - session(t_id) - users - userCategory
+                          - totalSession
 
 - `mutation`
   - 수업 추가(t_id, m_id, date, feedback = null)
-  - 수업 완료(m_id, session_id)
-  - 수업 삭제(m_id, session_id)
+  - 수업 삭제(t_id, m_id, session_id)
+  - 수업 완료(t_id, m_id, session_id)
 
 ### 2. 회원
 - `query`
-  - memberCategory(t_id)
-  - members(t_id) - memberCategory(m_id)
+  - userCategory(t_id)
+  - users(t_id) - userCategory(m_id)
   - session(m_id)
-  - members(phone: length 8)
+  - users(phone: length 8)
   - exerciseCategory(t_id) - exercise(category_id)
   
 - `mutation`
@@ -83,7 +83,7 @@
 ### 5. 전체
 - `query`
   - trainer info(t_id)
-  - members(t_id) - totalSession(m_id)
+  - users(t_id) - totalSession(m_id)
 
 - `mutation`
   - 비밀번호 변경(m_id, password, newPassword)
