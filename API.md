@@ -45,11 +45,11 @@
 
 ### 2. 회원
 - `query`
-  - userCategory(t_id)
-  - users(t_id) - userCategory(m_id)
-  - session(m_id)
+  - users(t_id) - userCategory
+                - totalSession
+                - session
   - users(phone: length 8)
-  - exerciseCategory(t_id) - exercise(category_id)
+  - exerciseCategory(t_id) - exercise
   
 - `mutation`
   - `manage-member`
@@ -71,11 +71,11 @@
 
 ### 3. 운동
 - `query`
-  - exerciseCategory(t_id) - exercise(category_id)
+  - exerciseCategory(t_id) - exercise
 
 - `mutation`
   - 운동 카테고리 추가(t_id, exerciseCategory_name)
-  - 운동 추가(t_id, name, category)
+  - 운동 추가(t_id, name, exerciseCategory_id)
   - 운동 삭제(t_id, exercise_id)
 
 ### 4. 채팅
@@ -88,7 +88,7 @@
 ### 5. 전체
 - `query`
   - trainer info(t_id)
-  - users(t_id) - totalSession(m_id)
+  - users(t_id) - totalSession
 
 - `mutation`
   - 비밀번호 변경(m_id, password, newPassword)
