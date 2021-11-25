@@ -52,15 +52,15 @@
   - exerciseCategory(t_id) - exercise(category_id)
   
 - `mutation`
-  - // manage-member
+  - `manage-member`
   - 회원 추가(t_id, m_id)
   - 회원 삭제(t_id, m_id)
   - 회원 카테고리 추가(t_id, memberCategory_name)
-  - // home, inbody
+  - `home`, `inbody`
   - 졸업 유무 변경(t_id, m_id, boolean)
   - 회원 카테고리 변경(t_id, m_id, memberCategory_name)
   - 세션 추가(m_id, session_date, cost, times, permission)
-  - // session
+  - `session`
   - 수업 추가(t_id, m_id, date, feedback = null)
   - 운동 종목 추가(t_id, exerciseCategory_id, name)
   - 운동 종목 삭제(exercise_id)
