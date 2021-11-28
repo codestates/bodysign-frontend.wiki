@@ -64,7 +64,7 @@
     - 수업 추가(t_id, m_id, date, feedback = null)
     - 운동 종목 추가(session_id, exercise_id)
     - 운동 종목 삭제(session_id, exercise_id)
-    - 볼륨 작성(exercise_id, weight, reps, sets)
+    - 볼륨 작성(session_id, exercise_id, weight, reps, sets)
     - 피드백 작성(session_id, feedback)
     - 피드백 완료(session_id, boolean)
 
