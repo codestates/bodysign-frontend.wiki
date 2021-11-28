@@ -10,7 +10,7 @@
 ### member(관리, 졸업)
 - manage-member > chat  
 - manage-member > [emailId]/info 
-- manage-member > [emailId]/session > detail ?? > select-exercise 	
+- manage-member > [emailId]/sessions > detail ?? > select-exercise 	
 - manage-member > [emailId]/inbody 
 
 ### exercise
