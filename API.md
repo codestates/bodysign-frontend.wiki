@@ -12,6 +12,8 @@
 ### 2. 수업
 - `query`
   - session(m_id) - exercise - volume
+- `mutation`
+  - time log
 
 ### 3. 채팅
 - `query`
@@ -54,6 +56,7 @@
 - `mutation`
   - `manage-member`
     - 회원 추가(t_id, m_id)
+    - 새로운 회원 추가(...arg, memberCategory_name)
     - 회원 삭제(t_id, m_id)
     - 회원 카테고리 추가(t_id, memberCategory_name)
   - `home`, `inbody`
