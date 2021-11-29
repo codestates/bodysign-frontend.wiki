@@ -17,9 +17,9 @@
 - exercise
 
 ### menu
-- menu > myinfo
-- menu > sales(매출)
-- menu > ledger(정산)
+- trainer-menu > myinfo
+- trainer-menu > sales(매출)
+- trainer-menu > ledger(정산)
 
 
 
@@ -35,11 +35,8 @@
 - chat
 
 ### menu
-- menu > myinfo
-- menu > inbody
-
-
-
+- user-menu > myinfo
+- user-menu > inbody
 
 
 
