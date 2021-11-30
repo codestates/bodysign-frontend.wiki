@@ -97,4 +97,3 @@
   - 비밀번호 변경(m_id, password, newPassword)
   - 정보 수정(m_id, email, phone)
   - 탈퇴(m_id, password)
-  - 기간 조회(start_session_date, end_session_date)
