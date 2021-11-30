@@ -1,6 +1,6 @@
-![schema1](https://cdn.discordapp.com/attachments/909964521752383549/914874844221431838/schema.png)
+<img width="1379" alt="스크린샷 2021-11-30 오후 10 19 23" src="https://user-images.githubusercontent.com/81743424/144054731-909fa91c-b57d-49b4-b652-e826311aae76.png">
 
-Last Update At: 2021-11-29
+Last Update At: 2021-11-30
 
 ### dbdiagram.io 에서 직접 확인하려면
 
@@ -68,7 +68,6 @@ Table trainers as T {
   createdAt date
   updatedAt date
   loginType LoginTypes
-  description varchar
 }
 
 Table sessions as S {
