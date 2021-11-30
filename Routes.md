@@ -36,7 +36,7 @@
 - chat
 
 ### menu
-- user-menu > myinfo
+- user-menu > userInfo
 - user-menu > inbody
 
 
