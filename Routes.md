@@ -24,7 +24,7 @@
 
 
 
-## index > member
+## index > user
 <main, session, chat, menu>
 ### main
 - main
