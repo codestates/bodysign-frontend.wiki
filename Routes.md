@@ -18,7 +18,7 @@
 - exercise
 
 ### menu
-- trainer-menu > myinfo
+- trainer-menu > trainerInfo
 - trainer-menu > sales(매출)
 - trainer-menu > ledger(정산)
 
