@@ -59,7 +59,7 @@
     - 새로운 회원정보 추가(...arg, memberCategory_name)
     - 회원 삭제(t_id, m_id)
     - 회원 카테고리 추가(t_id, memberCategory_name)
-  - `home`, `inbody`
+  - `info`, `inbody`
     - 졸업 유무 변경(t_id, m_id, boolean)
     - 회원 카테고리 변경(t_id, m_id, memberCategory_name)
     - 세션 추가(m_id, session_date, cost, times, permission)
