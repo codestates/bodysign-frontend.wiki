@@ -9,5 +9,6 @@
   - [Stacks](https://github.com/codestates/alumni_sideproject_02/wiki/Stacks)
   - [API](https://github.com/codestates/alumni_sideproject_02/wiki/API)
   - [Routes](https://github.com/codestates/alumni_sideproject_02/wiki/Routes)
+  - [OAuth] (https://github.com/codestates/alumni_sideproject_02/wiki/Oauth)
 
 - [SideBar Guide Reference](https://github.com/codestates/alumni_sideproject_02/wiki/SideBar-,-Guide-Reference)
