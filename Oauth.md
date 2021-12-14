@@ -11,3 +11,4 @@
 |---|---|
 | 클라이언트 ID | 228447519514-17eoff0h38vfipbkd7ata2gtt7e2bbo7.apps.googleusercontent.com |
 | 클라이언트 보안 비밀번호 | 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 |
+| 리다이렉트 URI | localhost:3000 |
