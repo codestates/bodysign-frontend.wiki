@@ -1,6 +1,7 @@
-<img width="1379" alt="스크린샷 2021-11-30 오후 10 19 23" src="https://user-images.githubusercontent.com/81743424/144054731-909fa91c-b57d-49b4-b652-e826311aae76.png">
+![Untitled](https://user-images.githubusercontent.com/62484853/146360051-cae95da2-9edb-4a0a-9251-70059a0ae4cb.png)
 
-Last Update At: 2021-11-30
+
+Last Update At: 2021-12-16
 
 ### dbdiagram.io 에서 직접 확인하려면
 
@@ -33,6 +34,20 @@ Enum DefaultStatus {
   removed
 }
 
+Enum InterestTypes {
+  PT
+  Workout
+  Crossfit
+  Yoga
+  Pilates
+  Etc
+}
+
+Enum SenderTypes {
+  User
+  Trainer
+}
+
 Table users as U {
   id int [pk, increment]
   trainerId int
@@ -43,11 +58,13 @@ Table users as U {
   phoneNumber varchar
   gender GenderStatus
   graduate boolean
-  status varchar
+  status DefaultStatus
   createdAt date
   updatedAt date
   loginType LoginTypes
   userCategoryId int
+  interest InterestTypes
+  dbPasswordSalt varchar
   
   indexes {
     (trainerId)
@@ -68,6 +85,7 @@ Table trainers as T {
   createdAt date
   updatedAt date
   loginType LoginTypes
+  description varchar
 }
 
 Table sessions as S {
@@ -76,6 +94,11 @@ Table sessions as S {
   trainerId int
   status SessionStatus
   feedback varchar
+  sentFeedback boolean
+  completeSession boolean
+  date date
+  createdAt date
+  updatedAt date
   
   indexes {
     (userId)
@@ -90,6 +113,8 @@ Table exercise_categories as EC {
   id int [pk, increment]
   trainerId int
   name varchar
+  createdAt date
+  updatedAt date
   
   indexes {
     (trainerId)
@@ -102,6 +127,8 @@ Table exercises as E {
   id int [pk, increment]
   exercise_category_id int
   name varchar
+  createdAt date
+  updatedAt date
   
   indexes {
     (exercise_category_id)
@@ -114,9 +141,8 @@ Table session_exercises as SE {
   id int [pk, increment]
   sessionId int
   name varchar
-  reps int
-  sets int
-  weight double
+  createdAt date
+  updatedAt date
   
   indexes {
     (sessionId)
@@ -125,12 +151,27 @@ Table session_exercises as SE {
 
 Ref: "session_exercises"."sessionId" > "sessions"."id"
 
+Table session_exercise_volumes as SEV {
+  id int [pk, increment]
+  sessionExerciseId int
+  reps int
+  sets int
+  weight double
+  seq int
+  createdAt date
+  updatedAt date
+}
+
 Table chats as C {
   id int [pk, increment]
   text varchar
   userId int
   trainerId int
   status DefaultStatus
+  createdAt date
+  updatedAt date
+  sender SenderTypes
+  seen boolean
   
   indexes {
     (userId, trainerId, status)
@@ -146,6 +187,8 @@ Table imgs as I {
   id int [pk, increment]
   url varchar
   chatId int
+  createdAt date
+  updatedAt date
   
   indexes {
     (chatId)
@@ -162,7 +205,9 @@ Table session_histories as SH {
   costPerSession int
   totalCount int
   usedCount int
-  comission int
+  commission int
+  createdAt date
+  updatedAt date
   
   indexes {
     (userId)
@@ -179,6 +224,8 @@ Table inbodies as IB {
   bodyFat double
   status DefaultStatus
   measuredDate date
+  createdAt date
+  updatedAt date
   
   indexes {
     (userId)
@@ -192,6 +239,8 @@ Table user_categories as UC {
   trainerId int
   name varchar
   status DefaultStatus
+  createdAt date
+  updatedAt date
   
   indexes {
     (trainerId)
@@ -201,13 +250,16 @@ Table user_categories as UC {
 Ref: "trainers"."id" < "user_categories"."trainerId"
 Ref: "user_categories"."id" < "users"."userCategoryId"
 
-Table non_registered_members as NRM {
+Table non_registered_users as NRU {
   id int [pk, increment]
   trainerId int
   userName varchar
   phoneNumber varchar
   gender GenderStatus
   status DefaultStatus
+  userCategoryId int
+  createdAt date
+  updatedAt date
   
   indexes {
     (trainerId)
@@ -215,5 +267,9 @@ Table non_registered_members as NRM {
   }
 }
 
-Ref: "trainers"."id" < "non_registered_members"."trainerId"
+Ref: "trainers"."id" < "non_registered_users"."trainerId"
+
+Ref: "user_categories"."id" < "non_registered_users"."userCategoryId"
+
+Ref: "session_exercises"."id" < "session_exercise_volumes"."sessionExerciseId"
 ```
