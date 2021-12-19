@@ -1,7 +1,6 @@
+![Untitled (1)](https://user-images.githubusercontent.com/62484853/146671263-09837f3d-ccd3-4194-910f-46a5d98dd682.png)
 
-
-
-Last Update At: 2021-12-16
+Last Update At: 2021-12-19
 
 ### dbdiagram.io 에서 직접 확인하려면
 
