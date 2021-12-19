@@ -1,4 +1,4 @@
-![Untitled](https://user-images.githubusercontent.com/62484853/146360051-cae95da2-9edb-4a0a-9251-70059a0ae4cb.png)
+
 
 
 Last Update At: 2021-12-16
@@ -200,6 +200,7 @@ Ref: "chats"."id" < "imgs"."chatId"
 Table session_histories as SH {
   id int [pk, increment]
   userId int
+  trainerId int
   status DefaultStatus
   date date
   costPerSession int
