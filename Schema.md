@@ -1,4 +1,4 @@
-![Untitled (1)](https://user-images.githubusercontent.com/62484853/146671263-09837f3d-ccd3-4194-910f-46a5d98dd682.png)
+![Untitled (1)](https://user-images.githubusercontent.com/81743424/146999906-12e82355-3c28-49f4-9ab7-781d57cfa2db.png)
 
 Last Update At: 2021-12-19
 
@@ -266,6 +266,14 @@ Table non_registered_users as NRU {
     (trainerId, gender)
   }
 }
+
+Table trainer_interest {
+  id int [pk, increment]
+  trainerId int
+  interest string
+}
+
+Ref: "trainers"."id" < "trainer_interest"."trainerId"
 
 Ref: "trainers"."id" < "non_registered_users"."trainerId"
 
